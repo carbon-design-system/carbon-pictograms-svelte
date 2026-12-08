@@ -1,6 +1,6 @@
 # Pictogram Index
 
-> 1576 pictograms from @carbon/pictograms@12.85.0
+> 1584 pictograms from @carbon/pictograms@12.89.0
 
 ## Usage
 
@@ -22,6 +22,7 @@
 - AdTech
 - AddDevice
 - AddDocument
+- AddUserGroup
 - AddCommentsMobile
 - AdvancedFraudProtection
 - AdvancedThreats
@@ -241,6 +242,8 @@
 - CicsVsamTransparencyForZOs
 - CirclePacking
 - Cleat
+- ClerkInventory
+- ClerkInventoryAlt
 - CricketBall
 - CricketBatAndBall
 - CricketField
@@ -784,6 +787,7 @@
 - IdentifyAndAccess
 - IdentifyAndResolveIssues
 - IdentityTrustAssessment
+- ImportItems
 - IncidentReporter
 - IndiaSouthAsia
 - InfrastructureAsAService
@@ -807,6 +811,7 @@
 - InternetOfThings_03
 - Invoice
 - IotMunich
+- IssueItem
 - ItInfrastructure
 - ItInfrastructureSoftware
 - JapanMtFuji
@@ -939,6 +944,8 @@
 - MobileChat
 - MobileDevelopment
 - MobileDevices
+- MobileNotification
+- MobileOffline
 - MobilePhone
 - MobilePos_01
 - MobilePos_02
@@ -1326,6 +1333,7 @@
 - Stethoscope
 - Stockholm
 - Storage
+- StoreRoom
 - StorageAreaNetworks
 - StorageForDataAndAi
 - StorageForResiliency
